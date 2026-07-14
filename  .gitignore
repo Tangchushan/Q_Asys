@@ -1,0 +1,18 @@
+# 虚拟环境
+.venv/
+Q_Asys/
+*.pyc
+__pycache__/
+
+# 环境变量（含 API Key，禁止上传）
+.env
+
+# 向量数据库（太大，不适合上传）
+chroma_db/
+
+# IDE
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
